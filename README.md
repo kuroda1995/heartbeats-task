@@ -110,7 +110,7 @@ timedatectl
   * 指定されたNTPサーバ（`ntp1.jst.mfeed.ad.jp` 〜 `ntp3.jst.mfeed.ad.jp`）と時刻同期を行い、サーバ間の時刻誤差による認証エラーやログ不整合を防ぐため。
 * **参照した一次情報源**
   * `man chronyd` / `man chronyc`
-  * chrony 公式ドキュメント（https://chrony-project.org/）
+  * chrony 公式ドキュメント https://chrony-project.org/
 * **実行したコマンドと結果**
 ```text
 grep -E "^(pool|server|#pool)" /etc/chrony.conf
@@ -128,7 +128,7 @@ chronyc sources
   * 不要なポートへの外部アクセスを遮断し、必要な通信のみを許可する基本的なセキュリティ対策を有効にするため。
 * **参照した一次情報源**
   * `man firewall-cmd` / `man systemctl`
-  * firewalld 公式ドキュメント（https://firewalld.org/）
+  * firewalld 公式ドキュメント https://firewalld.org/
 * **実行したコマンドと結果**
 ```text
 systemctl status firewalld --no-pager
@@ -366,7 +366,7 @@ curl -H "Host: taiji-hbtask.local" [http://127.0.0.1](http://127.0.0.1)
     * `--now`：オプション：自動起動の設定と同時に、今すぐサービスを起動（`start`）するオプション。
 * **参考にした一次情報源**
   * `man dnf` / `man httpd` / `man systemctl`
-  * Apache HTTP Server 2.4 公式ドキュメント（https://httpd.apache.org/docs/2.4/）
+  * Apache HTTP Server 2.4 公式ドキュメント https://httpd.apache.org/docs/2.4/
 * **実行したコマンドと結果**
 ```text
 [root@localhost ~]# dnf list installed httpd
@@ -419,8 +419,8 @@ Hint: Some lines were ellipsized, use -l to show in full.
   * `ServerName`：リクエストを振り分けるために、そのVirtualHostが受け持つドメイン名（ホスト名）とポート番号を指定する設定。
   * `DocumentRoot`：Webブラウザからアクセスされたときに公開するファイル（HTMLなど）を置く基準フォルダを指定する設定。
 * **参考にした一次情報源**
-  * Apache VirtualHost ドキュメント（https://httpd.apache.org/docs/2.4/vhosts/）
-  * Apache Core ディレクティブ（https://httpd.apache.org/docs/2.4/mod/core.html）
+  * Apache VirtualHost ドキュメント https://httpd.apache.org/docs/2.4/vhosts/
+  * Apache Core ディレクティブ https://httpd.apache.org/docs/2.4/mod/core.html
 * **実行したコマンドと結果**
 ```text
 [root@localhost ~]# firewall-cmd --list-all | grep -E "public|services:"
